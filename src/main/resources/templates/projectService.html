@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Service Information Form</title>
+    <style>
+        .button-container {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .nav-button {
+            padding: 12px 20px;
+            margin: 0 15px;
+            font-size: 18px;
+            color: white;
+            background-color: red;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .nav-button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+        }
+
+        .nav-button:active {
+            transform: translateY(0);
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #32a073;
+
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 450px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            color: #555;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Project Service Information</h1>
+
+    <form action="/submit-projectService" method="POST" >
+        <label for="serviceType">Service Type:</label>
+        <select id="serviceType" name="serviceType" required>
+            <option value="">Select a service</option>
+            <option value="webDevelopment">Web Development</option>
+            <option value="mobileApp">Mobile App Development</option>
+            <option value="dataAnalysis">Data Analysis</option>
+            <option value="machineLearning">Machine Learning</option>
+        </select>
+
+        <label for="technologyPreferences">Technology Preferences:</label>
+        <input type="text" id="technologyPreferences" name="technologyPreferences">
+
+        <label for="serviceDuration">Service Duration:</label>
+        <input type="text" id="serviceDuration" name="serviceDuration" required>
+
+        <label for="additionalInfo">Additional Information:</label>
+        <textarea id="additionalInfo" name="additionalInfo" rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</div>
+</body>
+</html>
